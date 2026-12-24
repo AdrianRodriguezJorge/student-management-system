@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+# 2.1 usa psycopg 3 por defecto para "postgresql://"
+sqlalchemy<2.1
+psycopg2-binary
+email-validator
+python-dotenv
